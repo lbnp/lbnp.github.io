@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head><meta charset="utf-8"><title>Tesla OAuth callback</title></head>
+<body>
+<h1>Tesla OAuth callback</h1>
+<p>認可コード:</p>
+<pre id="code" style="font-size:1.2em;word-break:break-all"></pre>
+<p>このコードをコピーして、g7pt-u の ~/.config/tesla/oauth-code.txt に貼り付けてください。コードは短時間で失効します。</p>
+<script>
+const p = new URLSearchParams(location.search);
+document.getElementById("code").textContent = p.get("code") || "(code がありません)";
+</script>
+</body>
+</html>
